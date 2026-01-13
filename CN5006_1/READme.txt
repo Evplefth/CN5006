@@ -1,0 +1,2 @@
+Οι διάφορες μεταξύ των view_submissions.php και view_submission.php είναι το ποίος τις βλέπει.
+Στο  view_submissions.php το type στο if check είναι 2 που σημαίνει ότι απευθύνεται καθηγητές ενώ στο view_submission.php είναι 1 άρα σε φοιτητές.
